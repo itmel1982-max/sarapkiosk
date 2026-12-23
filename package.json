@@ -1,0 +1,14 @@
+{
+  "name": "sarap-kiosk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sarap Kiosk — zero-dependency self-order kiosk, cashier display, customer screen, kitchen display and queue display",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

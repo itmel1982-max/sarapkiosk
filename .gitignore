@@ -1,0 +1,5 @@
+data/
+*.db
+*.db-*
+*.log
+node_modules/
